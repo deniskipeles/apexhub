@@ -6,17 +6,17 @@
 export interface Collections {
   "docs": {
     category: "getting started" | "integrations" | "core concepts" | "community guides" | "others";
-    added_by: number | string;
     content: string;
-    slug?: string;
     title: string;
+    slug?: string;
+    added_by: number | string;
   };
   "why_apexkit": {
+    description: string;
     icon?: string;
-    order?: number;
     title: string;
     color: string;
-    description: string;
+    order?: number;
   };
   "use_cases": {
     icon_string?: string;
@@ -26,71 +26,71 @@ export interface Collections {
   };
   "news": {
     date: string;
-    headline: string;
     body: string;
+    headline: string;
     is_featured?: boolean;
   };
   "roadmap": {
-    quarter?: string;
     progress?: number;
+    description: string;
+    quarter?: string;
     status?: "planned" | "in-progress" | "done";
     headline: string;
-    description: string;
   };
   "changelog": {
     version?: string;
     release_date?: string;
-    is_latest?: boolean;
     body: string;
+    is_latest?: boolean;
   };
   "blog": {
-    body: string;
-    author_id: number | string;
-    subheadline: string;
     cover_image?: string;
-    tags?: Record<string, any> | any[];
+    author_id: number | string;
+    body: string;
     headline: string;
+    subheadline: string;
     read_time?: string;
+    tags?: Record<string, any> | any[];
   };
   "optimizations": {
-    tags?: Record<string, any> | any[];
-    upvotes: number;
-    downvotes: number;
-    title: string;
     slug: string;
+    tags?: Record<string, any> | any[];
+    downvotes: number;
     content: string;
+    title: string;
+    upvotes: number;
     author_id: number | string;
   };
   "tenancy_offers": {
-    description: string;
-    available_slots: number;
-    region: string;
-    status: "available" | "full" | "waitlist";
     request_access_link: string;
-    specs: string;
+    description: string;
     provider_name: string;
+    region: string;
+    available_slots: number;
+    status: "available" | "full" | "waitlist";
+    specs: string;
     provider_id: number | string;
   };
   "hub_content": {
     title?: string;
   };
   "profiles": {
-    avatar?: string;
-    bio?: string;
     github_url?: string;
-    username?: string;
     last_name?: string;
     user_id: number | string;
+    username?: string;
+    avatar?: string;
+    bio?: string;
     first_name?: string;
   };
   "ecosystem_items": {
-    type: "starter" | "showcase" | "script" | "ai_action" | "schema" | "template" | "site";
-    install_command?: string;
-    description: string;
-    tags?: Record<string, any> | any[];
     url?: string;
     file: string;
+    install_command?: string;
+    tags?: Record<string, any> | any[];
     title: string;
+    type: "starter" | "showcase" | "script" | "ai_action" | "schema" | "template" | "site";
+    description: string;
     author_id: number | string;
   };
   "optimizations_conversations": {
@@ -104,29 +104,29 @@ export interface Collections {
     voter_id: number | string;
   };
   "careers": {
-    title: string;
-    type: string;
-    salary?: string;
-    department: string;
-    location: string;
-    description: string;
     author_id: number | string;
+    description: string;
+    location: string;
+    salary?: string;
+    type: string;
+    title: string;
+    department: string;
   };
   "jobs": {
-    company: string;
-    type: string;
     department?: string;
-    location: string;
-    description: string;
     apply_url: string;
+    description: string;
     title: string;
+    location: string;
+    type: string;
     salary: string;
+    company: string;
     author_id: number | string;
   };
   "tenant_registry": {
-    app_name: string;
     tenant_id: string;
     usage_or_description?: string;
+    app_name: string;
     owner_id: number | string;
   };
   "posts": {
@@ -135,17 +135,17 @@ export interface Collections {
   };
   "sandbox_registry": {
     sandbox_url?: string;
-    description?: string;
-    issue_title: string;
     sandbox_id: string;
     status: "open" | "closed";
+    description?: string;
+    issue_title: string;
     author_id: number | string;
   };
   "community_threads": {
-    content: string;
-    status?: "open" | "closed" | "in-progress";
     type: "discussion" | "issue";
+    status?: "open" | "closed" | "in-progress";
     title: string;
+    content: string;
     author_id: number | string;
   };
   "thread_comments": {
